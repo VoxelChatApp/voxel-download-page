@@ -86,10 +86,16 @@ function detectUserPlatform() {
         if (stickyTag) stickyTag.textContent = 'Android • v1.0.8';
       } else if (osName === 'Linux') {
         titleEl.textContent = 'Baixar para Linux';
-        subEl.textContent = 'v1.0.129 (.deb & terminal) • 140 MB';
+        subEl.textContent = 'v1.0.142 (.deb, x64)';
         iconEl.textContent = osIcon;
-        mainBtn.href = 'https://app.voxelchat.com.br/download/linux';
-        mainBtn.setAttribute('download', 'Voxel-1.0.129-amd64.deb');
+        mainBtn.href = 'https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.142/Voxel-1.0.142-amd64.deb';
+        mainBtn.setAttribute('download', 'Voxel-1.0.142-amd64.deb');
+        document.querySelectorAll('.header-actions a[download], .sticky-btn-download').forEach(link => {
+          link.href = mainBtn.href;
+          link.setAttribute('download', 'Voxel-1.0.142-amd64.deb');
+          link.textContent = 'Baixar .deb';
+          link.setAttribute('aria-label', 'Baixar Voxel para Linux');
+        });
       } else {
         titleEl.textContent = `Baixar para ${osName}`;
         subEl.textContent = `v${currentVersion} (Instalador .exe) • ${currentFileSize}`;
@@ -144,8 +150,11 @@ function updateAllDownloadLinks() {
   });
 
   const stickyTag = document.querySelector('.sticky-cta-tag');
-  if (stickyTag) stickyTag.textContent = window.navigator.userAgent.toLowerCase().includes('android')
-    ? 'Android • v1.0.8' : `Grátis • v${currentVersion}`;
+  if (stickyTag) {
+    const ua = window.navigator.userAgent.toLowerCase();
+    stickyTag.textContent = ua.includes('android') ? 'Android • v1.0.8'
+      : ua.includes('linux') ? 'Linux • v1.0.142' : `Grátis • v${currentVersion}`;
+  }
 
   const versionTag = document.querySelector('.version-tag');
   if (versionTag) versionTag.textContent = `v${currentVersion}`;
@@ -349,7 +358,7 @@ function setupDownloadRedirects() {
     el.addEventListener('click', (e) => {
       // If element is inside Linux card or download link for Linux, let normal download flow happen or handle target
       const href = el.getAttribute('href') || '';
-      if (href.includes('/download/linux') || href.endsWith('.deb') || href.endsWith('.apk')) {
+      if (href.includes('/download/linux') || /\.(deb|apk|AppImage|tar\.gz)$/.test(href)) {
         return; // standard download
       }
 

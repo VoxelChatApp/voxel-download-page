@@ -93,6 +93,29 @@ O clique na página principal inicia o download e navega para
 obrigado.html?download=started, sem iniciar o mesmo arquivo duas vezes.
 O acesso direto com ?download=auto mantém o início automático do download.
 
+## Preparação do Linux 1.0.142
+
+Esta revisão prepara os links `.deb` amd64 e AppImage x86_64 para o novo shell
+Electron/Rust. Não publicar o site antes de anexar os dois pacotes de produção
+validados à release `v1.0.142` em `VoxelChatApp/voxel-download-page`.
+Os pacotes `Voxel-Homolog-*` não servem para o site público.
+
+O workflow `App Linux` de `VoxelChatApp/voxel-homolog`, branch
+`feat/linux-desktop`, gera os instaladores e o arquivo `SHA256SUMS`, sem publicar.
+A matriz de validação instala os dois formatos em Ubuntu 22.04 e 24.04 e testa
+WebRTC, microfone, transmissão, áudio sem retorno da call e controle remoto em X11.
+Push-to-talk global e overlay também dependem de X11; Wayland depende dos portais
+do sistema para captura, e não é coberto por essa matriz.
+
+Os redirects Nginx, Apache e Vercel permanecem equivalentes. A rota
+`/download/linux/tar` é mantida como compatibilidade e passa a apontar para o
+AppImage; `/download/linux/appimage` é o endereço explícito novo.
+O `.deb` é o formato recomendado em Ubuntu/Debian. No Ubuntu 24.04, o AppImage
+pede autorização do administrador na primeira abertura para configurar o sandbox
+do Chromium somente para o Voxel.
+
+Verificação local: `node --test test/downloads.test.cjs`.
+
 ## 📦 Estrutura do Projeto
 
 ```text

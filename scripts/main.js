@@ -32,10 +32,10 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Default release state (auto-updated dynamically from GitHub API)
-let currentDownloadUrl = 'https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.144/Voxel-Setup-1.0.144.exe';
-let currentVersion = '1.0.144';
-let currentFileSize = '23.87 MB';
-let currentFileName = 'Voxel-Setup-1.0.144.exe';
+let currentDownloadUrl = 'https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.145/Voxel-Setup-1.0.145.exe';
+let currentVersion = '1.0.145';
+let currentFileSize = '23.88 MB';
+let currentFileName = 'Voxel-Setup-1.0.145.exe';
 
 /**
  * Auto-detect user OS and update primary download CTA
@@ -74,16 +74,16 @@ function detectUserPlatform() {
         titleEl.textContent = 'Baixar para Android';
         subEl.textContent = 'v1.0.8 (APK) • 60 MB • Android 8+';
         iconEl.textContent = osIcon;
-        mainBtn.href = 'https://app.voxelchat.com.br/android/Voxel-Android-1.0.8.apk';
-        mainBtn.setAttribute('download', 'Voxel-Android-1.0.8.apk');
+        mainBtn.href = 'https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.145/Voxel-Android-2.0.0.apk';
+        mainBtn.setAttribute('download', 'Voxel-Android-2.0.0.apk');
         document.querySelectorAll('.header-actions a[download], .sticky-btn-download').forEach(link => {
           link.href = mainBtn.href;
-          link.setAttribute('download', 'Voxel-Android-1.0.8.apk');
+          link.setAttribute('download', 'Voxel-Android-2.0.0.apk');
           link.textContent = 'Baixar APK';
           link.setAttribute('aria-label', 'Baixar Voxel para Android');
         });
         const stickyTag = document.querySelector('.sticky-cta-tag');
-        if (stickyTag) stickyTag.textContent = 'Android • v1.0.8';
+        if (stickyTag) stickyTag.textContent = 'Android • v2.0.0';
       } else if (osName === 'Linux') {
         titleEl.textContent = 'Baixar para Linux';
         subEl.textContent = 'v1.0.142 (.deb, x64)';
@@ -152,7 +152,7 @@ function updateAllDownloadLinks() {
   const stickyTag = document.querySelector('.sticky-cta-tag');
   if (stickyTag) {
     const ua = window.navigator.userAgent.toLowerCase();
-    stickyTag.textContent = ua.includes('android') ? 'Android • v1.0.8'
+    stickyTag.textContent = ua.includes('android') ? 'Android • v2.0.0'
       : ua.includes('linux') ? 'Linux • v1.0.142' : `Grátis • v${currentVersion}`;
   }
 

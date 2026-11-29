@@ -1,5 +1,49 @@
 [
   {
+    "version": "1.0.145",
+    "tag": "v1.0.145",
+    "releasedAt": "2026-11-29T18:33:30.963Z",
+    "title": "Apps de celular na produção",
+    "summary": "Apps Android e iPhone no mesmo servidor do desktop, com login por e-mail, Google e Apple.",
+    "platforms": [
+      "web",
+      "windows",
+      "android",
+      "ios"
+    ],
+    "sections": {
+      "added": [
+        "Novo app Android e app iPhone ligados à produção: mesma conta, amigos e servidores do desktop.",
+        "Login com Google no iPhone, pelo Safari, entrando sozinho ao voltar para o app.",
+        "Base do \"Entrar com a Apple\" no iPhone (liberada assim que a Apple ativar o recurso na conta)."
+      ],
+      "improved": [
+        "A homologação também volta a exigir conta: o acesso rápido sem cadastro foi removido."
+      ],
+      "fixed": []
+    },
+    "artifacts": {
+      "windows": {
+        "fileName": "Voxel-Setup-1.0.145.exe",
+        "url": "https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.145/Voxel-Setup-1.0.145.exe",
+        "sha256": "347fef2b641df9a766b7bbf02a59e259cecd1cc729e28a2c36845ed2ea3c89ae",
+        "sizeBytes": 25036807
+      },
+      "android": {
+        "versionCode": 579188,
+        "versionName": "2.0.0",
+        "url": "https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.145/Voxel-Android-2.0.0.apk",
+        "sha256": "73fa8733e42459b896cbd0d2fe6aaaefd995acd41b0029885bdf9ea4e905b10c",
+        "sizeBytes": 57829811
+      },
+      "ios": {
+        "buildNumber": 8,
+        "testflight": true
+      }
+    },
+    "source": "dd3d737b71251f0ca6cb400ee3013f078d8efa33"
+  },
+  {
     "version": "1.0.144",
     "tag": "v1.0.144",
     "releasedAt": "2026-11-29T17:37:15.574Z",

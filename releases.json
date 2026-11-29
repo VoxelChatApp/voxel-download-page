@@ -1,5 +1,45 @@
 [
   {
+    "version": "1.0.144",
+    "tag": "v1.0.144",
+    "releasedAt": "2026-11-29T17:37:15.574Z",
+    "title": "Atualização de manutenção",
+    "summary": "Atualização de manutenção: instalador Windows publicado e verificado automaticamente e correções no site de download.",
+    "platforms": [
+      "web",
+      "windows"
+    ],
+    "sections": {
+      "added": [],
+      "improved": [
+        "Instalador Windows compilado, conferido e publicado automaticamente, com SHA-256 verificado.",
+        "Notas da versão estruturadas, base para a futura tela de novidades no app e no site."
+      ],
+      "fixed": [
+        "Links de download e redirecionamentos do site sempre apontam para a versão atual do Windows.",
+        "Publicação interrompida é retomada sem duplicar nem trocar o instalador já enviado."
+      ]
+    },
+    "artifacts": {
+      "windows": {
+        "fileName": "Voxel-Setup-1.0.144.exe",
+        "url": "https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.144/Voxel-Setup-1.0.144.exe",
+        "sha256": "94340bd1fec9c3d1e01670d4240d8818bd15c8b40a982dcf6a213192ca94c1c9",
+        "sizeBytes": 25033646
+      },
+      "android": {
+        "versionCode": null,
+        "versionName": null,
+        "url": null
+      },
+      "ios": {
+        "buildNumber": null,
+        "testflight": false
+      }
+    },
+    "source": "d60ce77396a6567e3ce2d92abe386b5365809c8a"
+  },
+  {
     "version": "1.0.143",
     "source": "5366af66642c7b8b5647c6cdcaf4f14c8bd60d11",
     "releasedAt": "2026-11-29T13:50:18.946Z",

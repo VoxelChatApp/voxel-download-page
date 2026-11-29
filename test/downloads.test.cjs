@@ -43,9 +43,9 @@ test('Linux redirects agree across Nginx, Apache and Vercel',()=>{
     assert.ok(!text.includes('Voxel-1.0.129'));
   }
 });
-test('the current homepage offers the new deb and AppImage without changing Windows',()=>{
+test('the current homepage offers Linux packages alongside the current Windows installer',()=>{
   const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
   const card=html.match(/<div class="pf"[^>]*><span class="badge">LNX[\s\S]*?<\/div>/)?.[0];
   assert.ok(card);assert.ok(card.includes(deb));assert.ok(card.includes(appimage));assert.ok(!card.includes('.tar.gz'));
-  assert.ok(html.includes('Voxel-Setup-1.0.142.exe'));
+  assert.ok(html.includes('Voxel-Setup-1.0.143.exe'));
 });

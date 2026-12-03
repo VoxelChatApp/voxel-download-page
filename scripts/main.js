@@ -32,10 +32,10 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Default release state (auto-updated dynamically from GitHub API)
-let currentDownloadUrl = 'https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.145/Voxel-Setup-1.0.145.exe';
-let currentVersion = '1.0.145';
-let currentFileSize = '23.88 MB';
-let currentFileName = 'Voxel-Setup-1.0.145.exe';
+let currentDownloadUrl = 'https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.146/Voxel-Setup-1.0.146.exe';
+let currentVersion = '1.0.146';
+let currentFileSize = '23.89 MB';
+let currentFileName = 'Voxel-Setup-1.0.146.exe';
 
 /**
  * Auto-detect user OS and update primary download CTA

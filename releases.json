@@ -1,5 +1,43 @@
 [
   {
+    "version": "1.0.147",
+    "tag": "v1.0.147",
+    "releasedAt": "2026-12-03T14:43:50.704Z",
+    "title": "Controle remoto volta para o jogo sozinho",
+    "summary": "Depois de permitir o controle, o Voxel coloca a janela do jogo na frente para o convidado conseguir jogar.",
+    "platforms": [
+      "web",
+      "windows"
+    ],
+    "sections": {
+      "added": [
+        "Botão \"Voltar para o jogo\" no Remote Play quando o controle está pausado."
+      ],
+      "improved": [],
+      "fixed": [
+        "Ao permitir o controle, a janela do jogo volta para a frente e o botão do convidado deixa de ficar cinza."
+      ]
+    },
+    "artifacts": {
+      "windows": {
+        "fileName": "Voxel-Setup-1.0.147.exe",
+        "url": "https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.147/Voxel-Setup-1.0.147.exe",
+        "sha256": "7414fa72f10e2f44bfc2051e43a5829caf9693ca7fa93907ffbc53572f886388",
+        "sizeBytes": 25035106
+      },
+      "android": {
+        "versionCode": null,
+        "versionName": null,
+        "url": null
+      },
+      "ios": {
+        "buildNumber": null,
+        "testflight": false
+      }
+    },
+    "source": "e1ec598fda61ac174f50af5ffbef79f0ac2037e4"
+  },
+  {
     "version": "1.0.146",
     "tag": "v1.0.146",
     "releasedAt": "2026-12-03T14:16:50.497Z",

@@ -1,5 +1,54 @@
 [
   {
+    "version": "1.0.151",
+    "tag": "v1.0.151",
+    "releasedAt": "2026-12-18T16:33:08.368Z",
+    "title": "Player de música novo e call mais estável",
+    "summary": "O player de música foi refeito, o mute ficou sincronizado para todos e agora dá para trocar a tela compartilhada sem parar a transmissão.",
+    "platforms": [
+      "android",
+      "ios",
+      "web",
+      "windows"
+    ],
+    "sections": {
+      "added": [
+        "Botão Trocar tela: mude a tela ou janela compartilhada sem interromper quem está assistindo.",
+        "Player de música com aleatório, repetir fila ou faixa e limpar fila.",
+        "Menu Atividades no botão do controle, com Watch Party, jogos e Voxel Remote Play."
+      ],
+      "improved": [
+        "Player de música redesenhado: o player fica à esquerda e a fila em lista à direita, com botões maiores.",
+        "A Watch Party saiu de perto do botão de compartilhar tela, onde era confundida com ele.",
+        "Na tela cheia o mouse fica livre e o cursor só some depois de alguns segundos parado."
+      ],
+      "fixed": [
+        "As músicas não começam mais com alguns segundos já tocados.",
+        "O player não pula mais de música sozinho.",
+        "Quem está mutado aparece mutado para todos, inclusive depois de reconectar ou de tirar o ensurdecer.",
+        "Não é mais preciso apertar Esc para usar o mouse na tela cheia."
+      ]
+    },
+    "artifacts": {
+      "windows": {
+        "fileName": "Voxel-Setup-1.0.151.exe",
+        "url": "https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.151/Voxel-Setup-1.0.151.exe",
+        "sha256": "0e19590e12da4ac9749e8b9b5bec18e84ad6d050d7b10bf4937283b0017d0cc0",
+        "sizeBytes": 25036634
+      },
+      "android": {
+        "versionCode": null,
+        "versionName": null,
+        "url": null
+      },
+      "ios": {
+        "buildNumber": null,
+        "testflight": false
+      }
+    },
+    "source": "988e7ab513594695220f3e03f49594099abba86c"
+  },
+  {
     "version": "1.0.149",
     "tag": "v1.0.149",
     "releasedAt": "2026-12-07T22:52:53.872Z",

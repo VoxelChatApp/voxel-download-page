@@ -1,5 +1,51 @@
 [
   {
+    "version": "1.0.152",
+    "tag": "v1.0.152",
+    "releasedAt": "2026-12-18T22:38:14.249Z",
+    "title": "Visual novo do Voxel",
+    "summary": "O Voxel ganhou um visual novo, mais limpo e com o grid de fundo, e as janelas agora podem ser arrastadas e ficam onde você deixar.",
+    "platforms": [
+      "android",
+      "ios",
+      "web",
+      "windows"
+    ],
+    "sections": {
+      "added": [
+        "Janelas soltas: o player, as configurações, os jogos e o compartilhar tela podem ser arrastados e abrem no mesmo lugar da próxima vez.",
+        "Dá para usar o app por trás com as janelas abertas, e a última clicada fica na frente.",
+        "Botão Jogos na barra da call, com a Watch Party, Xadrez, Quiz e DUNO."
+      ],
+      "improved": [
+        "Visual novo e plano em todo o app: login, configurações, perfil, medalhas, DMs, player de música, Watch Party e configurações do espaço.",
+        "Ícones novos e mais claros, incluindo o do Voxel Remote Play.",
+        "O grid de fundo do Voxel ficou mais visível."
+      ],
+      "fixed": [
+        "A música da sala continua avançando mesmo com o app minimizado."
+      ]
+    },
+    "artifacts": {
+      "windows": {
+        "fileName": "Voxel-Setup-1.0.152.exe",
+        "url": "https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.152/Voxel-Setup-1.0.152.exe",
+        "sha256": "78a354f7bbef7c60020b88c3d71412c08b1afcbd4d197b3d34c7da90e7f6e90a",
+        "sizeBytes": 25041243
+      },
+      "android": {
+        "versionCode": null,
+        "versionName": null,
+        "url": null
+      },
+      "ios": {
+        "buildNumber": null,
+        "testflight": false
+      }
+    },
+    "source": "6ee3986d6687bbf7788965af414863bfb148fcc0"
+  },
+  {
     "version": "1.0.151",
     "tag": "v1.0.151",
     "releasedAt": "2026-12-18T16:33:08.368Z",

@@ -1,5 +1,43 @@
 [
   {
+    "version": "1.0.153",
+    "tag": "v1.0.153",
+    "releasedAt": "2026-12-19T18:08:48.366Z",
+    "title": "Correção na foto de perfil",
+    "summary": "A tela de ajustar a foto de perfil voltou a funcionar: dá para dar zoom, centralizar e aplicar a foto normalmente.",
+    "platforms": [
+      "android",
+      "ios",
+      "web",
+      "windows"
+    ],
+    "sections": {
+      "added": [],
+      "improved": [],
+      "fixed": [
+        "A tela Ajustar foto de perfil não respondia aos cliques no computador."
+      ]
+    },
+    "artifacts": {
+      "windows": {
+        "fileName": "Voxel-Setup-1.0.153.exe",
+        "url": "https://github.com/VoxelChatApp/voxel-download-page/releases/download/v1.0.153/Voxel-Setup-1.0.153.exe",
+        "sha256": "d8d9a63119b829312a79a9b474146159e458841fccbfda6b485bce1702c4aa48",
+        "sizeBytes": 25037763
+      },
+      "android": {
+        "versionCode": null,
+        "versionName": null,
+        "url": null
+      },
+      "ios": {
+        "buildNumber": null,
+        "testflight": false
+      }
+    },
+    "source": "2551878181863996b2222e43b795c9e00b57cfb5"
+  },
+  {
     "version": "1.0.152",
     "tag": "v1.0.152",
     "releasedAt": "2026-12-18T22:38:14.249Z",
